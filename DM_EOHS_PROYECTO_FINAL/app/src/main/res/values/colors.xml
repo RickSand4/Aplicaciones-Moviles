@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="background">#0B0F14</color>
+    <color name="surface">#151B23</color>
+    <color name="surface_alt">#1F2A37</color>
+    <color name="surface_pressed">#263548</color>
+    <color name="button_pressed">#0E7490</color>
+    <color name="button_border">#35516B</color>
+    <color name="button_disabled_border">#2B3644</color>
+
+    <color name="accent">#00E5FF</color>
+    <color name="text_primary">#F5F7FA</color>
+    <color name="text_secondary">#9AA7B4</color>
+    <color name="icon_tint">#E6F7FF</color>
+
+    <color name="status_disconnected">#EF5350</color>
+    <color name="status_connecting">#FFC107</color>
+    <color name="status_connected">#00E676</color>
+
+    <color name="danger">#D32F2F</color>
+    <color name="danger_pressed">#B71C1C</color>
+    <color name="danger_border">#FF8A80</color>
+</resources>

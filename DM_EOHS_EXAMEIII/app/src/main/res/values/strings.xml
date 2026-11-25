@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Dummy Store</string>
+    <string name="main_subtitle">Catálogo de productos</string>
+    <string name="btn_consultar">Consultar Productos</string>
+    <string name="btn_actualizar">Actualizar</string>
+    <string name="loading">Cargando productos</string>
+    <string name="error_no_connection">Sin conexión. Revisa tu red e intenta nuevamente.</string>
+    <string name="error_http">Error del servidor (%1$d). Intenta nuevamente.</string>
+    <string name="error_generic">Ocurrió un error inesperado. Intenta nuevamente.</string>
+    <string name="error_product_not_found">No se pudo cargar el producto.</string>
+    <string name="empty_initial">Presiona \"Consultar Productos\" para cargar el catálogo.</string>
+    <string name="empty_products">No se encontraron productos.</string>
+    <string name="detail_title">Detalle del Producto</string>
+    <string name="description_label">Descripción</string>
+    <string name="product_category">Categoría: %1$s</string>
+    <string name="product_brand">Marca: %1$s</string>
+    <string name="product_rating">Calificación: %1$s</string>
+    <string name="no_brand">Sin marca</string>
+    <string name="back_content_description">Regresar</string>
+    <string name="product_image">Imagen del producto</string>
+    <string name="product_image_content_description">Imagen de %1$s</string>
+</resources>

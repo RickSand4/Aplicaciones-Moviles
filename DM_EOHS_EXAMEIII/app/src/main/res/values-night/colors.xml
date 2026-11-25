@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#5EEAD4</color>
+    <color name="on_primary">#003731</color>
+    <color name="brand_secondary">#FBBF24</color>
+    <color name="on_secondary">#1F2937</color>
+    <color name="background">#0B1220</color>
+    <color name="surface">#111827</color>
+    <color name="on_surface">#E2E8F0</color>
+    <color name="on_surface_variant">#94A3B8</color>
+    <color name="error">#F2B8B5</color>
+    <color name="placeholder">#1E293B</color>
+    <color name="rating">#FBBF24</color>
+</resources>

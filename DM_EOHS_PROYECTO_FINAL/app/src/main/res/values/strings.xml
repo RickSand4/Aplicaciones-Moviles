@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Carrito RC ESP32</string>
+
+    <string name="status_disconnected">Desconectado</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_connected">Conectado</string>
+    <string name="status_bluetooth_unavailable">Bluetooth no disponible</string>
+
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="connecting">Conectando…</string>
+
+    <string name="speed_label">Velocidad</string>
+    <string name="speed_level_format">Nivel %1$d/10 · %2$d%%</string>
+    <string name="speed_level_max" formatted="false">Nivel Máx · 100%</string>
+
+    <string name="emergency">EMERGENCIA</string>
+    <string name="forward">Adelante</string>
+    <string name="backward">Atrás</string>
+    <string name="left">Izquierda</string>
+    <string name="right">Derecha</string>
+    <string name="stop">STOP</string>
+    <string name="control_hint">Suelta una dirección para frenar</string>
+
+    <string name="devices_title">Dispositivos vinculados</string>
+    <string name="devices_empty">No hay dispositivos Bluetooth vinculados.\n\nEmpareja el carrito \"Carrito_ESP32\" en los ajustes de Bluetooth del sistema y vuelve a intentarlo.</string>
+    <string name="open_bluetooth_settings">Abrir ajustes de Bluetooth</string>
+    <string name="bluetooth_settings">Emparejar dispositivo</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Cerrar</string>
+    <string name="unknown_device">Dispositivo desconocido</string>
+    <string name="device_name_highlight">★ %1$s</string>
+
+    <string name="permissions_title">Permisos necesarios</string>
+    <string name="permissions_message">La aplicación necesita permisos de Bluetooth para buscar y conectar con el carrito. Actívalos en los ajustes de la aplicación.</string>
+    <string name="open_app_settings">Abrir ajustes de la app</string>
+
+    <string name="bluetooth_disabled">Activa Bluetooth para conectar con el carrito.</string>
+    <string name="bluetooth_unavailable">Este dispositivo no tiene Bluetooth disponible.</string>
+</resources>
